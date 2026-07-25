@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <defs>
+    <linearGradient id="roomBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="bedHead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="sheetGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="goldAcc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Wall -->
+  <rect width="400" height="260" rx="12" fill="url(#roomBg)"/>
+  
+  <!-- Wall Art Lines -->
+  <path d="M0 160 L400 160" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <rect x="140" y="30" width="120" height="70" rx="6" fill="#1E293B" stroke="url(#goldAcc)" stroke-width="1.5"/>
+  <circle cx="200" cy="65" r="20" fill="none" stroke="url(#goldAcc)" stroke-width="1"/>
+  <path d="M 180 65 L 220 65" stroke="url(#goldAcc)" stroke-width="1"/>
+  
+  <!-- Bed Headboard -->
+  <rect x="80" y="110" width="240" height="60" rx="8" fill="url(#bedHead)" stroke="#475569" stroke-width="1"/>
+  
+  <!-- Pillows -->
+  <rect x="100" y="125" width="80" height="30" rx="6" fill="#CBD5E1"/>
+  <rect x="220" y="125" width="80" height="30" rx="6" fill="#CBD5E1"/>
+  
+  <!-- Bed Sheets -->
+  <rect x="70" y="150" width="260" height="85" rx="8" fill="url(#sheetGrad)"/>
+  <rect x="70" y="195" width="260" height="40" rx="0" fill="url(#goldAcc)" opacity="0.9"/>
+
+  <!-- Lamps -->
+  <path d="M 50 90 L 60 110 L 40 110 Z" fill="url(#goldAcc)"/>
+  <line x1="50" y1="110" x2="50" y2="150" stroke="#64748B" stroke-width="2"/>
+  
+  <path d="M 350 90 L 360 110 L 340 110 Z" fill="url(#goldAcc)"/>
+  <line x1="350" y1="110" x2="350" y2="150" stroke="#64748B" stroke-width="2"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="pearlGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8C547" />
+      <stop offset="100%" stop-color="#C8972A" />
+    </linearGradient>
+    <linearGradient id="sapphireGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a3f6f" />
+      <stop offset="100%" stop-color="#0a1f3d" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#sapphireGrad)"/>
+  <path d="M 22 46 L 22 24 L 32 16 L 42 24 L 42 46 Z" fill="none" stroke="url(#pearlGold)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 32 24 L 32 46" stroke="url(#pearlGold)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="30" r="2.5" fill="url(#pearlGold)"/>
+  <path d="M 16 46 L 48 46" stroke="url(#pearlGold)" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

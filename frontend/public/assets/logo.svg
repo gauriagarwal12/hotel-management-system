@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" fill="none">
+  <defs>
+    <linearGradient id="pearlGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8C547" />
+      <stop offset="100%" stop-color="#C8972A" />
+    </linearGradient>
+    <linearGradient id="sapphireGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a3f6f" />
+      <stop offset="100%" stop-color="#0a1f3d" />
+    </linearGradient>
+  </defs>
+  <!-- Icon Shield -->
+  <rect x="6" y="6" width="48" height="48" rx="14" fill="url(#sapphireGrad)" stroke="#2a5298" stroke-width="1.5"/>
+  <!-- Crown / Building Icon -->
+  <path d="M 22 38 L 22 22 L 30 16 L 38 22 L 38 38 Z" fill="none" stroke="url(#pearlGold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 30 22 L 30 38" stroke="url(#pearlGold)" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="30" cy="27" r="2" fill="url(#pearlGold)"/>
+  <path d="M 18 38 L 42 38" stroke="url(#pearlGold)" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Text Logo -->
+  <text x="66" y="32" font-family="'Outfit', 'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="700" fill="#F0F4FF" letter-spacing="1">AURA</text>
+  <text x="134" y="32" font-family="'Outfit', 'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="400" fill="#E8C547" letter-spacing="1">LUXE</text>
+  <text x="67" y="46" font-family="'Inter', sans-serif" font-size="9" font-weight="600" fill="#7ea8d8" letter-spacing="2.5">HOTEL &amp; RESORT SUITE</text>
+</svg>
