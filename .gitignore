@@ -2,8 +2,24 @@
 backend/venv/
 **/__pycache__/
 *.py[cod]
+.venv/
+venv/
+.env
 *.pyo
 *.pyd
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# Node
+node_modules/
+dist/
+
+# Environment files
+.env.local
+.env.production
 
 # Database
 backend/db.sqlite3
