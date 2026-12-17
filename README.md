@@ -82,27 +82,31 @@ hotel-management-system/
 │   ├── guests/
 │   ├── rooms/
 │   ├── hotel_management/
-│   │   ├── settings.py
-│   │   ├── urls.py
-│   │   └── wsgi.py
+│   ├── media/
+│   ├── .python-version
 │   ├── manage.py
 │   └── requirements.txt
 │
 ├── frontend/
+│   ├── public/
 │   ├── src/
 │   │   ├── api/
+│   │   │   └── axios.js
 │   │   ├── components/
+│   │   ├── context/
 │   │   ├── pages/
-│   │   └── ...
-│   ├── public/
+│   │   ├── App.jsx
+│   │   ├── index.css
+│   │   └── main.jsx
 │   ├── .env.example
+│   ├── index.html
 │   ├── package.json
+│   ├── package-lock.json
 │   └── vite.config.js
 │
+├── .gitignore
 └── README.md
 ```
-
----
 
 ## ⚙️ Installation & Setup
 
@@ -232,42 +236,41 @@ http://127.0.0.1:8000/admin/
 
 ## 🔗 API Endpoints
 
-The backend exposes REST API endpoints for authentication, room management, guest management, and bookings.
+The backend exposes RESTful API endpoints for authentication, room management, guest management, and booking operations using Django REST Framework.
 
 ### Authentication
 
 | Method | Endpoint | Description |
 |---|---|---|
 | POST | `/api/auth/register/` | Register a staff account |
-| POST | `/api/token/` | Obtain JWT tokens |
-| POST | `/api/token/refresh/` | Refresh access token |
+| POST | `/api/auth/guest-login/` | Guest login |
+| POST | `/api/token/` | Obtain JWT access and refresh tokens |
+| POST | `/api/token/refresh/` | Refresh JWT access token |
 
 ### Room Management
 
 | Method | Endpoint | Description |
 |---|---|---|
-| GET / POST | `/api/rooms/` | List and create rooms |
-| GET | `/api/rooms/available/` | Retrieve available rooms |
-| GET / POST | `/api/rooms/types/` | Retrieve and create room types |
+| GET, POST | `/api/rooms/` | List and create rooms |
+| GET, PUT, PATCH, DELETE | `/api/rooms/{id}/` | Retrieve, update, or delete a room |
+| GET, POST | `/api/rooms/types/` | List and create room types |
+| GET, PUT, PATCH, DELETE | `/api/rooms/types/{id}/` | Retrieve, update, or delete a room type |
 
 ### Guest Management
 
 | Method | Endpoint | Description |
 |---|---|---|
-| GET / POST | `/api/guests/` | List and create guest records |
+| GET, POST | `/api/guests/` | List and create guest records |
+| GET, PUT, PATCH, DELETE | `/api/guests/{id}/` | Retrieve, update, or delete a guest |
 
 ### Booking Management
 
 | Method | Endpoint | Description |
 |---|---|---|
-| GET / POST | `/api/bookings/` | List and create bookings |
-| POST | `/api/bookings/{id}/check_in/` | Check in a guest |
-| POST | `/api/bookings/{id}/check_out/` | Check out a guest |
-| GET | `/api/bookings/dashboard_stats/` | Retrieve dashboard statistics |
+| GET, POST | `/api/bookings/` | List and create bookings |
+| GET, PUT, PATCH, DELETE | `/api/bookings/{id}/` | Retrieve, update, or delete a booking |
 
-> Note: Replace `{id}` with the relevant booking ID. Protected endpoints require valid authentication credentials.
-
----
+**Note:** Replace `{id}` with the relevant resource ID. Protected endpoints require valid authentication credentials. Additional custom ViewSet actions are documented only after verification of their implementation.
 
 ## 🗄️ Database Configuration
 
